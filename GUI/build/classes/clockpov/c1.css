@@ -1,0 +1,40 @@
+.button{-fx-border-color:black;
+        
+-fx-background-color: white;
+}
+#button2:hover{
+    -fx-background-color:orange;
+    -fx-border-color: white;
+    -fx-font-weight: bold;
+    
+    
+    
+}
+#button1:hover{-fx-background-color: #33ff33;
+-fx-border-color: white;
+  -fx-font-weight: bold;}
+.label
+{
+-fx-background-color: white;
+-fx-opacity: 0.7;
+-fx-flex-grow: 20;
+}
+.label:hover
+{
+    -fx-background-color: linear-gradient(#ffff66,#ffff66);
+-fx-opacity: 0.7;
+}
+#text
+{
+    -fx-background-color: linear-gradient(#999999,#ffffff);
+    -fx-font-size: 18;
+}
+#text:focused{
+    -fx-background-color:#ffffff;
+    
+}
+
+   
+
+#rect{-fx-background-color: white;
+-fx-opacity: 0.5}

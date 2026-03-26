@@ -1,0 +1,21 @@
+.button
+{
+    -fx-background-color: white;
+    -fx-border-style: none;
+   -fx-padding: 20 20 20 20;
+   -fx-font-size: 15;
+}
+.button:hover
+{
+    -fx-border-color: yellow;
+  
+}
+#text
+{
+    -fx-background-color:linear-gradient(#cccccc,white);
+}
+.label
+{
+    -fx-font-size: 14;
+   -fx-font-weight: bold;
+}
